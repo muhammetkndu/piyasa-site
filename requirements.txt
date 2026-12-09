@@ -1,0 +1,7 @@
+streamlit>=1.40
+yfinance
+pandas
+requests
+feedparser
+google-genai
+pydantic
